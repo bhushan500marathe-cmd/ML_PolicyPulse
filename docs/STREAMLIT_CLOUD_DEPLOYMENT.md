@@ -2,6 +2,8 @@
 
 Streamlit Community Cloud can launch `app.py` from a GitHub repository. Keep the original customer CSV, SQLite database, and Power BI files out of the repository.
 
+The root `requirements.txt` pins scikit-learn to `1.9.0`, the version used to save the committed model. Keep that version aligned if the model is retrained; scikit-learn does not support loading pickled models across different library versions.
+
 ## Before deployment
 
 The app needs these files at startup:
