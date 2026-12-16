@@ -1,5 +1,9 @@
 # Insurance Policy Offer Response Model
 
+[![Open the live PolicyPulse app](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://mlpolicypulse-9wt5zamfp8xcgsnndtwy4w.streamlit.app/)
+
+**Live app:** [Open PolicyPulse](https://mlpolicypulse-9wt5zamfp8xcgsnndtwy4w.streamlit.app/)
+
 This project predicts whether a customer will accept an insurance policy offer (`Response` = 1) from customer, vehicle, premium, policy channel, and tenure characteristics.
 
 ## Project layout
