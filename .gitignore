@@ -1,0 +1,43 @@
+# Customer data and local databases
+Data/
+docs/Data/
+outputs/*
+!outputs/
+!outputs/model_metrics.csv
+!outputs/feature_importance.csv
+!outputs/best_model.joblib
+*.db
+*.sqlite
+*.sqlite3
+
+# Trained models and generated Power BI / project bundles
+*.joblib
+*.pkl
+*.pbix
+*.zip
+POWER BI/
+
+# Generated reports and presentations may contain embedded data
+*.pdf
+*.pptx
+*.docx
+
+# Temporary files, notebook checkpoints, and Python cache
+tmp/
+.codex*/
+__pycache__/
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+*.py[cod]
+
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.streamlit/*.secrets.toml
+.aws/
+*.pem
+*.key
+credentials*
+secrets*
